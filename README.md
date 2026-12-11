@@ -6,6 +6,8 @@ This tool is designed for inferring chromatin interaction strength and developme
 
 # Updates:
 
+**2026.12.11, Code & Resource for revised manuscript.** https://github.com/YZJenny/InferC-revision-analyses
+
 **2024.08.25, v1.0.0 - first version.** details about this version is described in our paper.
 
 </br>
@@ -16,6 +18,8 @@ This tool is designed for inferring chromatin interaction strength and developme
 * [Requirements](#requirements)
 * [Usage](#usage)
 * [Datasets](#datasets)
+* [Supporting Materials for Revised Manuscript](https://github.com/YZJenny/InferC-revision-analyses)
+
 
 </br>
 
