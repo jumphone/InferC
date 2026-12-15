@@ -2,9 +2,8 @@
 CORES=5
 
 #####################################################
-# InferC: infer contact map from scATAC-seq data
-# Feng Zhang
-# 2025
+# InferC: Inferring Chromatin Architecture and Developmental Potential using Single-cell Chromatin Accessibility
+# Zijun Yan, Yang Yang, Pengbo Hao, Yuhai Wang, and Feng Zhang
 ######################################################
 
 
