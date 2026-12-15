@@ -6,6 +6,8 @@ This tool is designed for inferring chromatin interaction strength and developme
 
 # Updates:
 
+**2026.12.15, paper has been accepted by TCBB.**  Zijun Yan, Yang Yang, Pengbo Hao, Yuhai Wang, and Feng Zhang; InferC: Inferring Chromatin Architecture and Developmental Potential using Single-cell Chromatin Accessibility.
+
 **2026.12.11, Code & Resource for revised manuscript.** https://github.com/YZJenny/InferC-revision-analyses
 
 **2024.08.25, v1.0.0 - first version.** details about this version is described in our paper.
