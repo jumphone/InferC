@@ -4,6 +4,8 @@
 
 This tool is designed for inferring chromatin interaction strength and developmental potential of cells using scATAC-seq data
 
+</br>
+
 # Updates:
 
 **2026.12.15, paper has been accepted by TCBB.**  Zijun Yan, Yang Yang, Pengbo Hao, Yuhai Wang, and Feng Zhang; InferC: Inferring Chromatin Architecture and Developmental Potential using Single-cell Chromatin Accessibility.
