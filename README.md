@@ -185,7 +185,7 @@ This tool is designed for inferring chromatin interaction strength and developme
 
 **Raw data**: please check **Supplementary Table 1** in our paper
 
-**Processed data**: [BaiduNetdisk](https://pan.baidu.com/s/11o2fzAkUmNuIKMg0sk8KYg?pwd=34q2)
+**Processed data**: [BaiduNetdisk](https://pan.baidu.com/s/1maXCf2_BT21INC87Q4U5sw?pwd=2026)
 
 </br>
 
