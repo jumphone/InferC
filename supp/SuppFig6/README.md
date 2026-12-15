@@ -1,4 +1,4 @@
-### High-resolution figures
+# High-resolution Figures
 
 batch1 - Muscle
 
